@@ -1,0 +1,6 @@
+{
+  "name": "Voltra — Flagship Electronics Store",
+  "description": "Premium electronics e-commerce storefront featuring smartphones, laptops, tablets, audio, gaming, wearables, smart home tech, and a full admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
